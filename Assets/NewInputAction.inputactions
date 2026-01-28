@@ -1,0 +1,77 @@
+{
+    "version": 1,
+    "name": "NewInputAction",
+    "maps": [
+        {
+            "name": "MouseInput",
+            "id": "8bc472ad-ac6c-4bc3-85a0-5c9df2108c50",
+            "actions": [
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "0bba8b6c-b8f3-403e-a3ba-33f2b56f067c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "b6a28b7b-e3c3-4e85-97e5-fa0867c94712",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "ef7bdb60-f50a-4fa6-8e86-ab4910e15567",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6c36d971-ac4c-4314-9ca1-21fc55697a8b",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dad6f569-b8d3-45c2-9d7a-473153640a64",
+                    "path": "<Mouse>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c8b6f0ae-aa05-44fc-bea9-0128d6129f3e",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
